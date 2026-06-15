@@ -55,7 +55,7 @@ bash ${JUICER} \
   -s MboI \
   -a "OLIG2 HiCHIP" \
   -z ${JUICERDIR}/references/hg38.fa \
-  -y ${JUICERDIR}/restriction_sites/hg38_MboI.txt \
+  -y ${JUICERDIR}/restriction_sites/hg38_Arima.txt \
   -p ${JUICERDIR}/references/hg38.chrom.sizes \
   -D ${JUICERDIR} \
   -Q 120:00 \
